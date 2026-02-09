@@ -1,10 +1,10 @@
 
 import "./globals.css";
 // import { Poppins } from "next/font/google";
-import { Changa_One } from "next/font/google";
+// import { Changa_One } from "next/font/google";
 
 import Header from "@/app/components/layouts/Header";
-
+import Footer from "@/app/components/layouts/Footer";
 // const geistSans = Geist({
 //   variable: "--font-geist-sans",
 //   subsets: ["latin"],
@@ -50,7 +50,10 @@ export default function RootLayout({
       >
 
         <Header/>
+        <main className="flex-grow">
         {children}
+        </main>
+        <Footer/>
       </body>
     </html>
   );
